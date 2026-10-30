@@ -1,0 +1,120 @@
+[首页 / Home](https://github.com/XS-MLVP/toffee/wiki/Home)
+
+## 中文
+
+- [首页](https://github.com/XS-MLVP/toffee/wiki/zh-Home)
+- **教程**
+  - [学习路线](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-index)
+  - [0. 准备环境](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-installation)
+  - [1. 第一次 PASS 和 FAIL](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-first-test)
+  - [2. 输入与时钟](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-clock-and-input)
+  - [3. 多组数据与边界](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-more-cases)
+  - [4. 提取 Driver](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-driver)
+  - [5. 延迟输出与 Monitor](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-monitor)
+  - [6. 组装 Agent](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-agent-test)
+  - [7. 模型与测试环境](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-reference-model)
+  - [8. 流水、多批次与取消](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-pipeline)
+  - [9. 看懂失败](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-failures)
+  - [10. 功能覆盖率](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-coverage)
+  - [选读：乱序响应](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-out-of-order)
+  - [选读：原生时钟与项目 DUT](https://github.com/XS-MLVP/toffee/wiki/zh-getting-started-native-and-next)
+- **操作指南**
+  - [按任务查找](https://github.com/XS-MLVP/toffee/wiki/zh-guides-index)
+  - **仿真与事件**
+    - [配置 Execution 与 Backend](https://github.com/XS-MLVP/toffee/wiki/zh-guides-execution-and-backend)
+    - [等待 Trigger 与超时](https://github.com/XS-MLVP/toffee/wiki/zh-guides-triggers)
+    - [编译条件、Sequence 与 FSM](https://github.com/XS-MLVP/toffee/wiki/zh-guides-compiled-triggers)
+    - [持续订阅事件](https://github.com/XS-MLVP/toffee/wiki/zh-guides-subscriptions)
+    - [集成 asyncio 与 pytest](https://github.com/XS-MLVP/toffee/wiki/zh-guides-asyncio-and-pytest)
+  - **验证组件**
+    - [绑定信号与结构化数据](https://github.com/XS-MLVP/toffee/wiki/zh-guides-data)
+    - [编写 Driver](https://github.com/XS-MLVP/toffee/wiki/zh-guides-drivers)
+    - [采集 Monitor 输出](https://github.com/XS-MLVP/toffee/wiki/zh-guides-monitors)
+    - [接入 Agent 与参考模型](https://github.com/XS-MLVP/toffee/wiki/zh-guides-agents-and-reference-models)
+    - [使用 Scoreboard 检查事务](https://github.com/XS-MLVP/toffee/wiki/zh-guides-scoreboard)
+    - [使用协议视图](https://github.com/XS-MLVP/toffee/wiki/zh-guides-protocols)
+    - [流水输入与阶段重叠](https://github.com/XS-MLVP/toffee/wiki/zh-guides-pipeline-examples)
+  - **覆盖率与回归**
+    - [定义功能覆盖率](https://github.com/XS-MLVP/toffee/wiki/zh-guides-coverage)
+    - [用类定义覆盖模型](https://github.com/XS-MLVP/toffee/wiki/zh-guides-coverage-classes)
+    - [统计事务覆盖](https://github.com/XS-MLVP/toffee/wiki/zh-guides-coverage-transactions)
+    - [统计时序覆盖](https://github.com/XS-MLVP/toffee/wiki/zh-guides-coverage-patterns)
+    - [功能点与跨用例覆盖](https://github.com/XS-MLVP/toffee/wiki/zh-guides-functional-points)
+    - [组合验证环境](https://github.com/XS-MLVP/toffee/wiki/zh-guides-verification-flow)
+    - [运行测试与汇总覆盖率](https://github.com/XS-MLVP/toffee/wiki/zh-guides-runner)
+  - **迁移与维护**
+    - [迁移到 Toffee 2](https://github.com/XS-MLVP/toffee/wiki/zh-guides-toffee-v2-migration)
+    - [版本、CI 与发布](https://github.com/XS-MLVP/toffee/wiki/zh-guides-versioning-and-releases)
+  - [可运行示例](https://github.com/XS-MLVP/toffee/wiki/zh-examples)
+- **参考**
+  - [参考目录](https://github.com/XS-MLVP/toffee/wiki/zh-reference-index)
+  - [API 索引](https://github.com/XS-MLVP/toffee/wiki/zh-reference-api)
+  - [Execution 参数与生命周期](https://github.com/XS-MLVP/toffee/wiki/zh-reference-execution)
+  - [Runner 命令与产物](https://github.com/XS-MLVP/toffee/wiki/zh-reference-runner)
+  - [原生表达式与资源](https://github.com/XS-MLVP/toffee/wiki/zh-guides-expressions-and-resources)
+  - [行为与限制](https://github.com/XS-MLVP/toffee/wiki/zh-reference-semantics-and-limitations)
+  - [功能与回归索引](https://github.com/XS-MLVP/toffee/wiki/zh-reference-feature-map)
+- **原理说明**
+  - [理解设计](https://github.com/XS-MLVP/toffee/wiki/zh-explanation-index)
+  - [仿真调度与资源归属](https://github.com/XS-MLVP/toffee/wiki/zh-explanation-execution-model)
+  - [检查、覆盖率与回归结果](https://github.com/XS-MLVP/toffee/wiki/zh-explanation-coverage-results)
+
+## English
+
+- [Home](https://github.com/XS-MLVP/toffee/wiki/en-Home)
+- **Tutorials**
+  - [Learning path](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-index)
+  - [0. Prepare your environment](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-installation)
+  - [1. Your first PASS and FAIL](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-first-test)
+  - [2. Inputs and clocks](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-clock-and-input)
+  - [3. More cases and boundaries](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-more-cases)
+  - [4. Extract a Driver](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-driver)
+  - [5. Delayed output and a Monitor](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-monitor)
+  - [6. Assemble an Agent](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-agent-test)
+  - [7. Models and the test environment](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-reference-model)
+  - [8. Pipelines, batches, and cancellation](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-pipeline)
+  - [9. Understand failures](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-failures)
+  - [10. Functional coverage](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-coverage)
+  - [Optional: out-of-order responses](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-out-of-order)
+  - [Optional: native clocks and project DUTs](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-native-and-next)
+- **How-to guides**
+  - [Find your task](https://github.com/XS-MLVP/toffee/wiki/en-guides-index)
+  - **Simulation and events**
+    - [Configure Execution and Backend](https://github.com/XS-MLVP/toffee/wiki/en-guides-execution-and-backend)
+    - [Wait for triggers and timeouts](https://github.com/XS-MLVP/toffee/wiki/en-guides-triggers)
+    - [Compile conditions, Sequence, and FSM](https://github.com/XS-MLVP/toffee/wiki/en-guides-compiled-triggers)
+    - [Subscribe to events](https://github.com/XS-MLVP/toffee/wiki/en-guides-subscriptions)
+    - [Integrate asyncio and pytest](https://github.com/XS-MLVP/toffee/wiki/en-guides-asyncio-and-pytest)
+  - **Verification components**
+    - [Bind signals and structured data](https://github.com/XS-MLVP/toffee/wiki/en-guides-data)
+    - [Write a Driver](https://github.com/XS-MLVP/toffee/wiki/en-guides-drivers)
+    - [Capture Monitor output](https://github.com/XS-MLVP/toffee/wiki/en-guides-monitors)
+    - [Connect Agents and models](https://github.com/XS-MLVP/toffee/wiki/en-guides-agents-and-reference-models)
+    - [Check transactions with Scoreboard](https://github.com/XS-MLVP/toffee/wiki/en-guides-scoreboard)
+    - [Use protocol views](https://github.com/XS-MLVP/toffee/wiki/en-guides-protocols)
+    - [Pipeline input and overlap stages](https://github.com/XS-MLVP/toffee/wiki/en-guides-pipeline-examples)
+  - **Coverage and regressions**
+    - [Define functional coverage](https://github.com/XS-MLVP/toffee/wiki/en-guides-coverage)
+    - [Declare coverage with classes](https://github.com/XS-MLVP/toffee/wiki/en-guides-coverage-classes)
+    - [Collect transaction coverage](https://github.com/XS-MLVP/toffee/wiki/en-guides-coverage-transactions)
+    - [Collect temporal coverage](https://github.com/XS-MLVP/toffee/wiki/en-guides-coverage-patterns)
+    - [Requirements and cross-case coverage](https://github.com/XS-MLVP/toffee/wiki/en-guides-functional-points)
+    - [Assemble a verification environment](https://github.com/XS-MLVP/toffee/wiki/en-guides-verification-flow)
+    - [Run tests and aggregate coverage](https://github.com/XS-MLVP/toffee/wiki/en-guides-runner)
+  - **Migration and maintenance**
+    - [Migrate to Toffee 2](https://github.com/XS-MLVP/toffee/wiki/en-guides-toffee-v2-migration)
+    - [Versions, CI, and releases](https://github.com/XS-MLVP/toffee/wiki/en-guides-versioning-and-releases)
+  - [Runnable examples](https://github.com/XS-MLVP/toffee/wiki/en-examples)
+- **Reference**
+  - [Reference index](https://github.com/XS-MLVP/toffee/wiki/en-reference-index)
+  - [API index](https://github.com/XS-MLVP/toffee/wiki/en-reference-api)
+  - [Execution parameters and lifecycle](https://github.com/XS-MLVP/toffee/wiki/en-reference-execution)
+  - [Runner commands and artifacts](https://github.com/XS-MLVP/toffee/wiki/en-reference-runner)
+  - [Native expressions and resources](https://github.com/XS-MLVP/toffee/wiki/en-guides-expressions-and-resources)
+  - [Semantics and limitations](https://github.com/XS-MLVP/toffee/wiki/en-reference-semantics-and-limitations)
+  - [Features and regressions](https://github.com/XS-MLVP/toffee/wiki/en-reference-feature-map)
+- **Explanation**
+  - [Understand the design](https://github.com/XS-MLVP/toffee/wiki/en-explanation-index)
+  - [Scheduling and resource ownership](https://github.com/XS-MLVP/toffee/wiki/en-explanation-execution-model)
+  - [Checking, coverage, and regression results](https://github.com/XS-MLVP/toffee/wiki/en-explanation-coverage-results)
+

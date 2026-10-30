@@ -1,0 +1,86 @@
+[源文档 / Source](https://github.com/XS-MLVP/toffee/blob/main/docs/en/guides/execution-and-backend.md) · [中文](https://github.com/XS-MLVP/toffee/wiki/zh-guides-execution-and-backend)
+
+# Configure Execution and Backend
+
+Place an existing DUT within a test scope and release resources afterwards.
+These snippets assume a project-provided `dut`, registered `dut.clock`, and compatible xspcomm bindings.
+For first-time integration, see [native clocks and project DUTs](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-native-and-next).
+
+## Create and close the backend
+
+Within an async test, create the backend, enter Execution, and close the backend in `finally`:
+
+```python
+from toffee import Execution, RisingEdge, XCommClockBackend
+
+backend = XCommClockBackend(dut.GetXClock())
+try:
+    async with Execution(backend, default_sample=RisingEdge(dut.clock)):
+        await RisingEdge(dut.clock)
+        # 在稳定上升沿读取并检查 DUT 输出。
+finally:
+    backend.close()
+```
+
+Release the DUT after the backend. Inside Execution use Trigger waits; do not call `dut.Step()` or
+run another clock task, even while paused. Execution cleans up its waits and components, while backend and DUT state persist.
+
+## Reuse a backend in pytest
+
+```python
+import pytest
+
+from toffee import Execution, XCommClockBackend
+
+
+@pytest.fixture(scope="session")
+def backend(dut):
+    backend = XCommClockBackend(dut.GetXClock())
+    try:
+        yield backend
+    finally:
+        backend.close()
+
+
+@pytest.mark.asyncio
+async def test_a(backend):
+    async with Execution(backend):
+        ...
+
+
+@pytest.mark.asyncio
+async def test_b(backend):
+    async with Execution(backend):
+        ...
+```
+
+This requires a session-scoped DUT fixture as well. Match a function-scoped DUT with a function-scoped
+backend; see the [fixture tutorial](https://github.com/XS-MLVP/toffee/wiki/en-getting-started-reference-model).
+Reusing the backend does not reset the clock or DUT. Run the project's reset sequence after entering Execution when needed.
+Construct and connect Agents before registering them with `Execution(backend, agents=[agent])`.
+Execution starts components and cleans them up in reverse order. Create fresh Agent instances after exit.
+See [Agent wiring](https://github.com/XS-MLVP/toffee/wiki/en-guides-agents-and-reference-models).
+
+## Submit inputs and pause explicitly
+
+Execution drains ready simulation work and its cascading wakeups before advancing the clock.
+AsyncDriver manages background driving without `sleep(0)` handoffs:
+
+```python
+async with Execution(backend), input_driver as driver:
+    inputs = [driver.send(request) for request in requests]
+    accepted = [await item for item in inputs]
+```
+
+Here `input_driver` is an AsyncDriver subclass. Its completion contract depends on the Driver;
+see [pipeline examples](https://github.com/XS-MLVP/toffee/wiki/en-guides-pipeline-examples).
+Draining ready work does not complete external I/O. Explicitly await configuration or initialization.
+Use `Execution.paused()` when the clock must remain frozen; do not await a simulation-dependent Trigger
+inside that context, since it cannot complete until simulation resumes.
+
+## Tune scheduling only when needed
+
+Start with default budgets. For `SimulationNotSettledError`, inspect tick, phase, and pending callbacks,
+including possible endless `sleep(0)` loops. Use `external_task` for independent services as described in
+[asyncio integration](https://github.com/XS-MLVP/toffee/wiki/en-guides-asyncio-and-pytest). Increase `max_settle_rounds` only for a known finite callback chain.
+See [Execution reference](https://github.com/XS-MLVP/toffee/wiki/en-reference-execution) and [execution model](https://github.com/XS-MLVP/toffee/wiki/en-explanation-execution-model).
