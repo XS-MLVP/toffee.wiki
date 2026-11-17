@@ -19,7 +19,7 @@ These guides are organized around project tasks. New users should start with the
 
 | Task | Guide |
 | --- | --- |
-| Bind DUT signals to structured objects | [Signals and Bundles](https://github.com/XS-MLVP/toffee/wiki/en-guides-data) |
+| Bind signals, structured Bundles, and fixed unpacked arrays | [Signals, Bundles, and arrays](https://github.com/XS-MLVP/toffee/wiki/en-guides-data) |
 | Drive single-cycle, multicycle, or overlapping inputs | [Drivers](https://github.com/XS-MLVP/toffee/wiki/en-guides-drivers) |
 | Capture outputs without missing brief responses | [Monitors](https://github.com/XS-MLVP/toffee/wiki/en-guides-monitors) |
 | Connect components and stateful models | [Agents and reference models](https://github.com/XS-MLVP/toffee/wiki/en-guides-agents-and-reference-models) |

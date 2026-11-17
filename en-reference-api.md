@@ -64,6 +64,7 @@ See [Execution reference](https://github.com/XS-MLVP/toffee/wiki/en-reference-ex
 | --- | --- |
 | `as_xdata` | Obtain/validate native XData |
 | `Bundle`, `BundleValue` | Structured live-signal view and immutable snapshot |
+| `SignalArray(source, *, name="array")`, `ArrayValue` | Bounded unpacked view with a read-only structure, retaining original `XData` leaves; `ArrayValue` is an immutable, bounded four-state snapshot with `LogicValue` leaves; see [arrays](https://github.com/XS-MLVP/toffee/wiki/en-guides-data#fixed-unpacked-arrays) |
 | `PackedArray`, `split_packed` | Split a packed bus into equal-width elements |
 | `PackedLayout`, `PackedView` | Nested, customized packed layouts |
 | `ReadyValid`, `Decoupled`, `Role` | Optional ready/valid channel views |
@@ -118,7 +119,7 @@ existing execution and reporting.
 | `ScoreboardTimeoutError` | Cycle-budget failure with operation, budget_cycles, elapsed_cycles, tick, context, and other structured attributes |
 | `DriverIncompleteError` | Accepted requests remain incomplete when Driver closes |
 | `MissingExpectedError` | Async transaction lacks explicit expected value or expected source |
-| `structural_differences` | Recursive differences across dataclasses, mappings, sequences, and BundleValue |
+| `structural_differences` | Recursive differences across dataclasses, mappings, sequences, BundleValue, and ArrayValue; arrays check bounds and retain actual indices |
 
 See [Scoreboard and pipelined transactions](https://github.com/XS-MLVP/toffee/wiki/en-guides-scoreboard) for complete examples.
 
