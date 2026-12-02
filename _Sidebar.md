@@ -27,6 +27,7 @@
     - [持续订阅事件](https://github.com/XS-MLVP/toffee/wiki/zh-guides-subscriptions)
     - [集成 asyncio 与 pytest](https://github.com/XS-MLVP/toffee/wiki/zh-guides-asyncio-and-pytest)
   - **验证组件**
+    - [初始化和检查验证工程](https://github.com/XS-MLVP/toffee/wiki/zh-guides-project-layout)
     - [绑定信号与结构化数据](https://github.com/XS-MLVP/toffee/wiki/zh-guides-data)
     - [编写 Driver](https://github.com/XS-MLVP/toffee/wiki/zh-guides-drivers)
     - [采集 Monitor 输出](https://github.com/XS-MLVP/toffee/wiki/zh-guides-monitors)
@@ -86,6 +87,7 @@
     - [Subscribe to events](https://github.com/XS-MLVP/toffee/wiki/en-guides-subscriptions)
     - [Integrate asyncio and pytest](https://github.com/XS-MLVP/toffee/wiki/en-guides-asyncio-and-pytest)
   - **Verification components**
+    - [Initialize and check a verification project](https://github.com/XS-MLVP/toffee/wiki/en-guides-project-layout)
     - [Bind signals and structured data](https://github.com/XS-MLVP/toffee/wiki/en-guides-data)
     - [Write a Driver](https://github.com/XS-MLVP/toffee/wiki/en-guides-drivers)
     - [Capture Monitor output](https://github.com/XS-MLVP/toffee/wiki/en-guides-monitors)

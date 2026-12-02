@@ -19,6 +19,7 @@
 
 | 任务 | 指南 |
 | --- | --- |
+| 创建工程、检查组件依赖和继承 | [初始化和检查验证工程](https://github.com/XS-MLVP/toffee/wiki/zh-guides-project-layout) |
 | 绑定信号、结构化 Bundle 与定长 unpacked 数组 | [信号、Bundle 与数组](https://github.com/XS-MLVP/toffee/wiki/zh-guides-data) |
 | 实现单周期、多周期或可重叠的输入 | [编写 Driver](https://github.com/XS-MLVP/toffee/wiki/zh-guides-drivers) |
 | 收集输出，避免漏掉单拍结果 | [编写 Monitor](https://github.com/XS-MLVP/toffee/wiki/zh-guides-monitors) |
